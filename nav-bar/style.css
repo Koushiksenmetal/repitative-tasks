@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-font: 'Bebas Neue', sans-serif;
+  --logo-font: 'Pacifico', cursive;
+  --logo2-font: 'Sedgwick Ave Display', cursive;
+  --primary-color: #f39c12;
+}
+
+nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 60px;
+}
+
+.logo {
+  font-family: var(--logo-font);
+  width: 48px;
+  height: 48px;
+  color: var(--primary-color);
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+nav ul li {
+  font-family: var(--primary-font);
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+nav ul li a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.cart-container {
+  position: relative;
+  cursor: pointer;
+}
+
+.cart-img {
+  width: 32px;
+  height: 32px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.Sign-Up-button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-family: var(--primary-font);
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-name {
+  font-family: var(--logo2-font);
+  font-size: 40px;
+  color: var(--primary-color);
+}
